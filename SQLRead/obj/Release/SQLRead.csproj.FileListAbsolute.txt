@@ -1,0 +1,13 @@
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\bin\Release\SQLRead.exe.config
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\bin\Release\SQLRead.exe
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\bin\Release\SQLRead.pdb
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.csproj.AssemblyReference.cache
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.Form1.resources
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.Properties.Resources.resources
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.csproj.GenerateResource.cache
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.csproj.CoreCompileInputs.cache
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.exe
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.pdb
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\bin\Release\System.Data.SQLite.dll
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\bin\Release\System.Data.SQLite.xml
+C:\Users\Yevhenii\Documents\Проекты программирование\SQLRead\obj\Release\SQLRead.csproj.Up2Date
